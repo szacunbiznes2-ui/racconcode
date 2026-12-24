@@ -1,0 +1,53 @@
+{
+ "site": {
+  "title": "Twój pomysł. Nasz kod.",
+  "sub": "Boty Discord, strony, grafika i montaż od ekipy Raccoon Code.",
+  "discord": "https://discord.gg/rR7DqCm2b7",
+  "faq": [
+   [
+    "Ile kosztuje realizacja projektu?",
+    "Każdy projekt wyceniamy osobno, zależnie od zakresu. Napisz na Discordzie, to podamy konkretną cenę."
+   ],
+   [
+    "Jak rozpocząć współpracę?",
+    "Dołącz na naszego Discorda, otwórz ticket i opisz pomysł, budżet i najważniejsze wymagania."
+   ],
+   [
+    "Kto może dodać portfolio na stronę?",
+    "Ekipa Raccoon Code z rangą zespołu, po zalogowaniu przez Discorda w panelu."
+   ],
+   [
+    "Ile trwa wykonanie zamówienia?",
+    "Zależy od wielkości projektu. Termin ustalamy przed startem."
+   ]
+  ]
+ },
+ "profiles": {
+  "me": {
+   "name": "Szacun",
+   "spec": "Montaż, Grafika, Logo, Animacje, Strony",
+   "bio": "Robię grafiki i montaż. Tworzę identyfikację Raccoon Code.",
+   "avatar": "uploads/szacun-avatar.jpg"
+  }
+ },
+ "projects": [
+  {
+   "id": "raccoon",
+   "by": "me",
+   "title": "Raccoon Code – zestaw grafik",
+   "cat": "Grafika",
+   "desc": "Ikona i baner serwera, emotki, zaproszenie i banery do embedów. Grudzień 2026.",
+   "link": "",
+   "img": "uploads/raccoon-pack.webp"
+  },
+  {
+   "id": "faceit",
+   "by": "me",
+   "title": "Faceit Hub Polska – zestaw grafik",
+   "cat": "Grafika",
+   "desc": "Komplet grafik dla serwera. Październik 2026.",
+   "link": "",
+   "img": "uploads/faceit.jpg"
+  }
+ ]
+}
